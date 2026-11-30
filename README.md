@@ -93,22 +93,22 @@ Seeded demo data: one professor class (Mobile App & Design, room M10-201, 5×5 s
 
 ## 8. Manual tests
 
-Tested on a Samsung SM-G781B (Android 13, professor) and an OPPO CPH2349 (Android 11, student).
+Tested on two real phones, a Samsung SM-G781B (Android 13) and an OPPO CPH2349 (Android 11), because Bluetooth can't be tested on the emulator. The demo video shows each result.
 
 | # | Type | Steps | Expected result | Actual result |
 | --- | --- | --- | --- | --- |
-| 1 | Normal workflow (W1) | Samsung: Demo professor → Start class. OPPO: Demo student → tap "Not checked in · enter code" → type the code + `B4` → Check in | Toast "Rawan Hijazi checked in at B4" on the Samsung; seat B4 turns cyan on the seat map; Focus mode opens on the OPPO | |
-| 2 | Invalid input | Student check-in box: type a wrong 6-digit code three times | "Wrong or expired code. Ask for the new one (2 tries left)", then 1 try left, then "Too many wrong codes. Try again in 60 s"; no code is accepted until the minute is over | |
-| 3 | Empty state | Professor → Students → Search → type `zz` | The list is replaced by "No students match your search" | |
-| 4 | Persistence after reopening | Student sends an excuse (W2) → swipe the app away from Recents → open it again | Still signed in (Remember me); History shows the excuse as **Pending**; attendance numbers unchanged | |
-| 5 | Edge case for the extra feature | Rawan has 4 absences = 6 h = **1st warning**. Professor (same phone as the excuse) accepts her excuse for one of them | Hours missed drop to 4.5 h and the warning chip changes from "1st warning" to "On track" on her record and on Home | |
-| 6 | Bluetooth edge case | Student phone out of range (or Bluetooth off on the professor's phone) → Check in | "Could not reach the professor's phone. You must be in the classroom (Bluetooth range)." No check-in is saved | |
+| 1 | Normal workflow (W1) | Professor phone: Demo professor → Start class. Student phone: Demo student → tap "Not checked in · enter code" → type the code + `A5` → Check in | Toast "Rawan Hijazi checked in at A5" on the professor's phone; seat A5 lights up on the seat map; Focus mode opens on the student's phone | Pass. Toast "Rawan Hijazi checked in at A5 (Bluetooth)", A5 lit up, Focus mode opened with Do Not Disturb on (demo video 0:55) |
+| 2 | Invalid input | Student: Absence excuse → pick a day and a reason → write `sick` in the note → Send | "Please write at least 10 letters" on the note field; nothing is sent | Pass. The message appeared and the excuse was not sent until the note was longer (demo video 2:47) |
+| 3 | Empty state | Professor → Students → Search → type `zz` | The list is replaced by "No students match your search" | Pass. The empty-state message replaced the list (demo video 3:32) |
+| 4 | Persistence after reopening | Student sends an excuse (W2) → swipe the app away from Recents → open it again | Still signed in (Remember me); History shows the excuse as **Pending** | Pass. Reopened signed in, excuse still Pending in History (demo video 3:05) |
+| 5 | Edge case for the extra feature | Rawan has 5 absences = 7.5 h = **1st warning**. Professor (same phone as the excuse) accepts her excuse for one of them | The day becomes Excused and hours missed drop to exactly 6 h (4 × 1.5). 6 h is still the 1st warning, because the rule is "6 h or more" | Pass. Toast "Excuse accepted: the absence is now excused"; hours went from 7.5 h to 6 h and the chip stayed "1st warning" (demo video 3:49) |
+| 6 | Bluetooth edge case | Bluetooth off on the professor's phone (or student out of range) → Check in | "Could not reach the professor's phone. You must be in the classroom (Bluetooth range)." No check-in is saved | Pass. The error appeared and the seat stayed empty (demo video 5:28) |
 
 ## 9. Screenshots
 
-| Professor seat map | Student check-in | Student Home + warning |
+| Professor: live seat map | Student: focus mode | Student: Home + warning |
 | --- | --- | --- |
-| ![Seat map](docs/screenshots/seat_map.png) | ![Check-in](docs/screenshots/check_in.png) | ![Home](docs/screenshots/home.png) |
+| <img src="docs/screenshots/seat_map.png" width="250" alt="Live seat map"> | <img src="docs/screenshots/focus.png" width="250" alt="Focus mode"> | <img src="docs/screenshots/home.png" width="250" alt="Home with 1st warning"> |
 
 ## 10. Project structure
 
