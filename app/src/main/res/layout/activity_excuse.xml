@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 3 · Absence excuse: absent day + camera photo + image editing + voice note -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_base"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/AX.TopBar">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            style="@style/AX.IconButton"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_back" />
+
+        <TextView
+            style="@style/AX.TopBarTitle"
+            android:paddingStart="8dp"
+            android:text="@string/absence_excuse" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:labelFor="@id/spClass"
+                android:text="@string/class_label" />
+
+            <Spinner
+                android:id="@+id/spClass"
+                style="@style/AX.Spinner" />
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:layout_marginTop="16dp"
+                android:labelFor="@id/spDay"
+                android:text="@string/absent_day" />
+
+            <Spinner
+                android:id="@+id/spDay"
+                style="@style/AX.Spinner" />
+
+            <!-- empty state: no absences to excuse in this class -->
+            <TextView
+                android:id="@+id/tvNoAbsences"
+                style="@style/AX.Small"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/no_absences"
+                android:textColor="@color/green_ink"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:layout_marginTop="16dp"
+                android:labelFor="@id/spReason"
+                android:text="@string/reason" />
+
+            <Spinner
+                android:id="@+id/spReason"
+                style="@style/AX.Spinner" />
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:layout_marginTop="16dp"
+                android:text="@string/photo_of_note" />
+
+            <FrameLayout
+                android:id="@+id/frPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+
+                <ImageView
+                    android:id="@+id/ivNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/photo_of_note"
+                    android:padding="8dp"
+                    android:scaleType="fitCenter" />
+
+                <LinearLayout
+                    android:id="@+id/llPhotoHint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_camera"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        style="@style/AX.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/tap_to_take_photo" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- image editing (like the Image Manipulator lab) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRotate"
+                    style="@style/AX.Button.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/rotate"
+                    app:icon="@drawable/ic_rotate" />
+
+                <Space
+                    android:layout_width="8dp"
+                    android:layout_height="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCrop"
+                    style="@style/AX.Button.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/crop"
+                    app:icon="@drawable/ic_crop" />
+
+                <Space
+                    android:layout_width="8dp"
+                    android:layout_height="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBrighten"
+                    style="@style/AX.Button.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/brighten"
+                    app:icon="@drawable/ic_sun" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:layout_marginTop="16dp"
+                android:text="@string/voice_message" />
+
+            <!-- voice note: MediaRecorder + MediaPlayer -->
+            <LinearLayout
+                style="@style/AX.Card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageButton
+                    android:id="@+id/btnRecord"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_circle_cyan"
+                    android:contentDescription="@string/record"
+                    android:padding="11dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_mic"
+                    app:tint="@color/on_cyan" />
+
+                <ImageButton
+                    android:id="@+id/btnPlayVoice"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_circle_input"
+                    android:contentDescription="@string/play_voice"
+                    android:padding="13dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_play"
+                    app:tint="@color/cyan" />
+
+                <TextView
+                    android:id="@+id/tvVoice"
+                    style="@style/AX.Small"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="@string/tap_to_record" />
+
+                <ImageButton
+                    android:id="@+id/btnDeleteVoice"
+                    style="@style/AX.IconButton"
+                    android:contentDescription="@string/delete"
+                    android:src="@drawable/ic_trash"
+                    app:tint="@color/text_muted" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/AX.FieldLabel"
+                android:layout_marginTop="16dp"
+                android:labelFor="@id/etNote"
+                android:text="@string/note_label" />
+
+            <EditText
+                android:id="@+id/etNote"
+                style="@style/AX.Input"
+                android:layout_height="96dp"
+                android:gravity="top|start"
+                android:hint="@string/note_hint"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:paddingTop="14dp" />
+
+            <!-- implicit intent: also email a copy -->
+            <CheckBox
+                android:id="@+id/cbEmailCopy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:minHeight="48dp"
+                android:text="@string/email_copy"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_footer"
+        android:paddingStart="24dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/send_to_professor"
+            app:icon="@drawable/ic_share" />
+    </LinearLayout>
+</LinearLayout>

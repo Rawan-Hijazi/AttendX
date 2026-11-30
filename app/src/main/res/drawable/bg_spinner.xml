@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spinner: input box with a chevron at the end -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_input" />
+            <stroke android:width="1dp" android:color="@color/border_card" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_spinner_arrow"
+        android:end="16dp"
+        android:gravity="end|center_vertical"
+        android:width="20dp"
+        android:height="20dp" />
+</layer-list>

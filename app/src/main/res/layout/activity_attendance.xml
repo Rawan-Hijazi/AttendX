@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 5 · Attendance (portrait): one pane. The list fragment, then the detail fragment on top (Back returns). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_base"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/AX.TopBar">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            style="@style/AX.IconButton"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_back" />
+
+        <TextView
+            android:id="@+id/tvAttTitle"
+            style="@style/AX.TopBarTitle"
+            android:paddingStart="8dp"
+            android:text="@string/attendance" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/listContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- not shown in portrait; it exists so a detail fragment restored after rotation has a home -->
+    <FrameLayout
+        android:id="@+id/detailContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 1 · Sign in: the Welcome screen and the Sign in screen in one activity.
+     Only one is visible at a time (we switch with setVisibility). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/signContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_base"
+    android:fitsSystemWindows="true">
+
+    <!-- screen 1: welcome video + permissions -->
+    <include
+        android:id="@+id/welcomeScreen"
+        layout="@layout/screen_welcome" />
+
+    <!-- screen 2: sign in form (hidden at first) -->
+    <include
+        android:id="@+id/signInScreen"
+        layout="@layout/screen_sign_in"
+        android:visibility="gone" />
+</FrameLayout>
