@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Options of the "more" button on the student Home (PopupMenu) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_map"
+        android:title="@string/campus_map" />
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/lang_switch" />
+    <item
+        android:id="@+id/action_sign_out"
+        android:title="@string/sign_out" />
+</menu>

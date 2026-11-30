@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen 1 · Welcome part of SignInActivity: intro video (VideoView) + runtime permissions -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_base"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/AX.TopBar">
+
+        <TextView
+            style="@style/AX.TopBarTitle"
+            android:text="@string/welcome" />
+
+        <ImageButton
+            android:id="@+id/btnClose"
+            style="@style/AX.IconButton"
+            android:contentDescription="@string/close"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="24dp">
+
+            <!-- FrameLayout: video with a play button and a chip on top -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="210dp"
+                android:background="@drawable/bg_video">
+
+                <VideoView
+                    android:id="@+id/videoIntro"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:layout_margin="1dp" />
+
+                <ImageView
+                    android:id="@+id/btnPlay"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_circle_cyan"
+                    android:contentDescription="@string/play_video"
+                    android:padding="20dp"
+                    android:src="@drawable/ic_play"
+                    app:tint="@color/on_cyan" />
+
+                <TextView
+                    style="@style/AX.Chip"
+                    android:layout_gravity="top|start"
+                    android:layout_margin="16dp"
+                    android:text="@string/how_it_works" />
+            </FrameLayout>
+
+            <TextView
+                style="@style/AX.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/three_steps" />
+
+            <include
+                android:id="@+id/step1"
+                layout="@layout/item_step" />
+
+            <include
+                android:id="@+id/step2"
+                layout="@layout/item_step" />
+
+            <include
+                android:id="@+id/step3"
+                layout="@layout/item_step" />
+
+            <LinearLayout
+                style="@style/AX.Card"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    style="@style/AX.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/allow_these"
+                    android:textColor="@color/text_muted" />
+
+                <LinearLayout
+                    android:id="@+id/rowNotif"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_bell"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        style="@style/AX.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="@string/perm_notifications" />
+
+                    <TextView
+                        android:id="@+id/tvPermNotif"
+                        style="@style/AX.Chip"
+                        android:text="@string/status_needed" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rowDnd"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_moon"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        style="@style/AX.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="@string/perm_dnd" />
+
+                    <TextView
+                        android:id="@+id/tvPermDnd"
+                        style="@style/AX.Chip"
+                        android:text="@string/status_needed" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rowCamera"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_camera"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        style="@style/AX.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="@string/perm_camera" />
+
+                    <TextView
+                        android:id="@+id/tvPermCamera"
+                        style="@style/AX.Chip"
+                        android:text="@string/status_needed" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rowLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_pin"
+                        app:tint="@color/cyan" />
+
+                    <TextView
+                        style="@style/AX.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="@string/perm_location" />
+
+                    <TextView
+                        android:id="@+id/tvPermLocation"
+                        style="@style/AX.Chip"
+                        android:text="@string/status_needed" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_footer"
+        android:paddingStart="24dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/get_started" />
+    </LinearLayout>
+</LinearLayout>

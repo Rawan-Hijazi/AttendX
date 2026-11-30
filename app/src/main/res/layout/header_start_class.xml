@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Form at the top of the Start class list: Spinner, room picker, SeekBars, ToggleButton -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp">
+
+    <TextView
+        android:id="@+id/tvProfGreeting"
+        style="@style/AX.Headline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvClassesToday"
+        style="@style/AX.Small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        style="@style/AX.FieldLabel"
+        android:layout_marginTop="16dp"
+        android:text="@string/course" />
+
+    <Spinner
+        android:id="@+id/spCourse"
+        style="@style/AX.Spinner" />
+
+    <TextView
+        style="@style/AX.FieldLabel"
+        android:layout_marginTop="16dp"
+        android:text="@string/room" />
+
+    <!-- opens the room picker popup (dialog) -->
+    <LinearLayout
+        android:id="@+id/rowRoom"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_input"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_pin"
+            app:tint="@color/cyan" />
+
+        <TextView
+            android:id="@+id/tvRoom"
+            style="@style/AX.Body"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1" />
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="@string/choose_room"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/text_muted" />
+    </LinearLayout>
+
+    <!-- rules: two SeekBars -->
+    <LinearLayout
+        style="@style/AX.Card"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/AX.Label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/late_after" />
+
+            <TextView
+                android:id="@+id/tvLate"
+                style="@style/AX.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/cyan" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/sbLate"
+            style="@style/AX.SeekBar"
+            android:max="30" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/AX.Label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/focus_limit" />
+
+            <TextView
+                android:id="@+id/tvFocus"
+                style="@style/AX.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/cyan" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/sbFocus"
+            style="@style/AX.SeekBar"
+            android:max="15" />
+    </LinearLayout>
+
+    <ToggleButton
+        android:id="@+id/tbClass"
+        style="@style/AX.Toggle"
+        android:layout_marginTop="16dp"
+        android:textOff="@string/start_class"
+        android:textOn="@string/end_class" />
+
+    <TextView
+        android:id="@+id/tvCheckinFrom"
+        style="@style/AX.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center" />
+
+    <TextView
+        style="@style/AX.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/today" />
+</LinearLayout>

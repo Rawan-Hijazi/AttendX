@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen 10 · Student detail fragment: alone on phones, next to the list in landscape -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_base">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvDetailAvatar"
+                style="@style/AX.Headline"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_circle_input"
+                android:gravity="center"
+                android:textColor="@color/cyan_ink" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDetailName"
+                    style="@style/AX.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvDetailId"
+                    style="@style/AX.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- extra feature: warning level -->
+                <TextView
+                    android:id="@+id/tvDetailWarn"
+                    style="@style/AX.Chip"
+                    android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- implicit intents: call (CALL_PHONE permission), SMS, email, add contact, share -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCall"
+                style="@style/AX.Button.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/call"
+                app:icon="@drawable/ic_call" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSms"
+                style="@style/AX.Button.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/sms"
+                app:icon="@drawable/ic_phone" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEmail"
+                style="@style/AX.Button.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/email"
+                app:icon="@drawable/ic_mail" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddContact"
+                style="@style/AX.Button.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/add_contact"
+                app:icon="@drawable/ic_contact" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShareReport"
+                style="@style/AX.Button.Small"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/share"
+                app:icon="@drawable/ic_share" />
+        </LinearLayout>
+
+        <!-- TableLayout -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:paddingStart="16dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="6dp"
+            android:stretchColumns="1">
+        <TableRow>
+
+            <TextView
+                style="@style/AX.Small"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/stat_attendance" />
+
+            <TextView
+                android:id="@+id/tvStatAttendance"
+                style="@style/AX.Label"
+                android:gravity="end"
+                android:paddingStart="12dp" />
+        </TableRow>
+
+        <View
+            android:layout_height="1dp"
+            android:background="@color/border_card" />
+
+        <TableRow>
+
+            <TextView
+                style="@style/AX.Small"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/stat_missed" />
+
+            <TextView
+                android:id="@+id/tvStatMissed"
+                style="@style/AX.Label"
+                android:gravity="end"
+                android:paddingStart="12dp" />
+        </TableRow>
+
+        <View
+            android:layout_height="1dp"
+            android:background="@color/border_card" />
+
+        <TableRow>
+
+            <TextView
+                style="@style/AX.Small"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/stat_late" />
+
+            <TextView
+                android:id="@+id/tvStatLate"
+                style="@style/AX.Label"
+                android:gravity="end"
+                android:paddingStart="12dp" />
+        </TableRow>
+
+        <View
+            android:layout_height="1dp"
+            android:background="@color/border_card" />
+
+        <TableRow>
+
+            <TextView
+                style="@style/AX.Small"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/stat_score" />
+
+            <TextView
+                android:id="@+id/tvStatScore"
+                style="@style/AX.Label"
+                android:gravity="end"
+                android:paddingStart="12dp" />
+        </TableRow>
+
+        <View
+            android:layout_height="1dp"
+            android:background="@color/border_card" />
+
+        <TableRow>
+
+            <TextView
+                style="@style/AX.Small"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="@string/stat_pickups" />
+
+            <TextView
+                android:id="@+id/tvStatPickups"
+                style="@style/AX.Label"
+                android:gravity="end"
+                android:paddingStart="12dp" />
+        </TableRow>
+        </TableLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card_cyan"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_sparkle"
+                    app:tint="@color/cyan_ink" />
+
+                <TextView
+                    style="@style/AX.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/weekly_summary"
+                    android:textColor="@color/cyan_ink" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSummary"
+                style="@style/AX.Small"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <!-- excuses sent by this student: Accept / Reject -->
+        <TextView
+            style="@style/AX.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/excuses_to_review" />
+
+        <LinearLayout
+            android:id="@+id/llExcuses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+
+        <!-- this course's records: update (present/absent) or remove a wrong one -->
+        <TextView
+            style="@style/AX.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/recent_sessions" />
+
+        <TextView
+            style="@style/AX.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/records_hint" />
+
+        <LinearLayout
+            android:id="@+id/llSessions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

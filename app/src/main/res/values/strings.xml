@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AttendX Code</string>
+
+
+    <!-- Common -->
+    <string name="tagline">IoT-powered smart attendance &amp; focus system</string>
+    <string name="chair_node">Class code · Bluetooth</string>
+    <string name="desk_node">SQLite · works offline</string>
+    <string name="back">Back</string>
+    <string name="more">More options</string>
+    <string name="close">Close</string>
+    <string name="share">Share</string>
+    <string name="search">Search</string>
+    <string name="save">Save</string>
+    <string name="permission_needed">Permission needed for this feature</string>
+    <string name="no_app_found">No app found to open this</string>
+    <string name="lang_switch">العربية</string>
+
+    <!-- Sign in -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="role_student">Student</string>
+    <string name="role_professor">Professor</string>
+    <string name="student_id">Student ID</string>
+    <string name="staff_id">Staff ID</string>
+    <string name="student_id_hint">e.g. U24200139</string>
+    <string name="staff_id_hint">e.g. P1001</string>
+    <string name="password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register_link">Don\'t have an account? Register</string>
+    <string name="register_hint">Ask your professor or IT to create your account</string>
+    <string name="wrong_login">Wrong ID or password</string>
+    <string name="enter_id">Enter your ID</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="welcome_toast">Welcome back, %1$s</string>
+
+    <!-- Welcome -->
+    <string name="welcome">Welcome</string>
+    <string name="how_it_works">How AttendX works</string>
+    <string name="play_video">Play video</string>
+    <string name="three_steps">Three steps, every class</string>
+    <string name="step1_title">Find your seat</string>
+    <string name="step1_sub">Sit anywhere in the room and note your seat, like B4.</string>
+    <string name="step2_title">Type the class code</string>
+    <string name="step2_sub">Enter the 6-digit code from the professor\'s screen and your seat. Your phone sends it to the professor\'s phone over Bluetooth, so you must be in the room.</string>
+    <string name="step3_title">Your phone goes quiet</string>
+    <string name="step3_sub">Focus mode starts by itself. Away from the app longer than the grace period = Distracted.</string>
+    <string name="allow_these">Allow these so AttendX can work</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_dnd">Do Not Disturb access</string>
+    <string name="perm_camera">Camera &amp; microphone</string>
+    <string name="status_allowed">Allowed</string>
+    <string name="status_needed">Tap to allow</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_class">Class</string>
+    <string name="nav_seats">Seats</string>
+    <string name="nav_students">Students</string>
+
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="notifications">Notifications</string>
+    <string name="good_morning">Good morning, %1$s</string>
+    <string name="good_afternoon">Good afternoon, %1$s</string>
+    <string name="good_evening">Good evening, %1$s</string>
+    <string name="checked_in">Checked in</string>
+    <string name="not_checked_in">Not checked in</string>
+    <string name="now">Now</string>
+    <string name="class_info">%1$s · %2$s–%3$s · Seat %4$s</string>
+    <string name="class_info_no_seat">%1$s · %2$s–%3$s</string>
+    <string name="maps">Maps</string>
+    <string name="focus_mode">Focus mode</string>
+    <string name="score">score</string>
+    <string name="focus_today">Focus today</string>
+    <string name="pickups_today">Pick-ups today</string>
+    <string name="streak">Streak</string>
+    <string name="days_fmt">%1$d days</string>
+    <string name="attendance_semester">Attendance this semester</string>
+    <string name="missed_fmt">%1$s h missed · 1st warning at 6 h (10%%)</string>
+    <string name="university_rule" formatted="false">University rule: 2nd warning at 9 h (15%), withdrawal at 12 h (20%).</string>
+    <string name="find_my_class">Find my class</string>
+    <string name="walk_fmt">%1$s · about %2$d min walk</string>
+    <string name="attendance_warning_title">Attendance warning</string>
+    <string name="attendance_warning_text">You have missed %1$s h of %2$s. Status: %3$s.</string>
+    <string name="no_warning">No attendance warnings. Keep it up!</string>
+    <string name="channel_name">Attendance and focus</string>
+
+    <!-- Focus -->
+    <string name="seat_chip">Checked in · Seat %1$s</string>
+    <string name="dnd_on">Do Not Disturb on</string>
+    <string name="dnd_off">Tap to allow Do Not Disturb</string>
+    <string name="of_class">of %1$d min class</string>
+    <string name="time_away">Time away from focus</string>
+    <string name="away_fmt">%1$s / %2$s</string>
+    <string name="pickups_fmt">%1$d phone pick-ups this class</string>
+    <string name="away_hint">You may leave the app for %1$d minutes in total this class. After that you are marked Distracted.</string>
+    <string name="focus_sounds">Focus sounds</string>
+    <string name="rain_quiet">Rain · plays quietly</string>
+    <string name="take_break">Take a break</string>
+    <string name="end_break">End break</string>
+    <string name="end_session">End session</string>
+    <string name="break_started">Break started: 5 minutes</string>
+    <string name="session_saved">Focus session saved</string>
+    <string name="low_focus_toast">You were away longer than the grace period: marked Distracted.</string>
+    <string name="not_checked_in_hint">Tap here and enter today\'s code from your professor to check in. Focus mode starts right away.</string>
+    <string name="back_after">Welcome back! You were away %1$d s</string>
+    <string name="pickup_detected">Phone pick-up detected</string>
+
+
+
+    <!-- Digital ID -->
+    <string name="status_ontime">On time</string>
+    <string name="status_late">Late</string>
+    <string name="status_late_fmt">Late %1$d min</string>
+    <string name="status_low">Distracted</string>
+    <string name="status_absent">Absent</string>
+    <string name="checkin_sub_fmt">%1$s · Seat %2$s · %3$s</string>
+
+    <!-- Map -->
+    <string name="navigate">Navigate</string>
+    <string name="on_campus">You\'re on campus</string>
+    <string name="off_campus">Not on campus yet</string>
+    <string name="walk_chip">%1$d min walk · %2$d m</string>
+    <string name="room_starts">%1$s · Room %2$s · starts %3$s</string>
+    <string name="share_location_text">I\'m heading to %1$s: %2$s</string>
+    <string name="location_needed">Allow location to see how far you are</string>
+
+    <!-- Absence excuse -->
+    <string name="absence_excuse">Absence excuse</string>
+    <string name="class_label">Class</string>
+    <string name="reason">Reason</string>
+    <string name="photo_of_note">Photo of your note</string>
+    <string name="tap_to_take_photo">Tap to take a photo of your note</string>
+    <string name="rotate">Rotate</string>
+    <string name="crop">Crop</string>
+    <string name="brighten">Brighten</string>
+    <string name="voice_message">Voice message</string>
+    <string name="tap_to_record">Tap the mic to record</string>
+    <string name="recording">Recording…</string>
+    <string name="note_hint">Write a short note</string>
+    <string name="send_to_professor">Send to professor</string>
+    <string name="excuse_sent">Excuse saved. Your professor will review it.</string>
+    <string name="take_photo_first">Take a photo first</string>
+    <string name="delete">Delete</string>
+    <string name="record">Record</string>
+
+    <!-- Profile -->
+    <string name="sign_out">Sign out</string>
+
+    <!-- Professor: start class -->
+    <string name="start_class">Start class</string>
+    <string name="end_class">End class</string>
+    <string name="classes_today_fmt">%1$d classes today</string>
+    <string name="course">Course</string>
+    <string name="room">Room</string>
+    <string name="choose_room">Choose a room</string>
+    <string name="late_after">Late after</string>
+    <string name="focus_limit">Grace period (time away from the app)</string>
+    <string name="min_fmt">%1$d min</string>
+    <string name="checkin_from">Students can check in from %1$s</string>
+    <string name="today">Today</string>
+    <string name="next">Next</string>
+    <string name="later">Later</string>
+    <string name="class_started">Class started. Students can check in now.</string>
+    <string name="class_ended">Class ended</string>
+    <string name="room_seats_fmt">%1$s · %2$d seats</string>
+    <string name="class_row_sub">Sec %1$s · %2$s · %3$s</string>
+
+    <!-- Professor: seat map -->
+    <string name="live_seat_map">Live seat map</string>
+    <string name="seat_sub_fmt">%1$s · %2$s · %3$s</string>
+    <string name="present_fmt">%1$d of %2$d present</string>
+    <string name="ontime_fmt">%1$d on time</string>
+    <string name="late_fmt">%1$d late</string>
+    <string name="low_fmt">%1$d distracted</string>
+    <string name="empty_fmt">%1$d empty</string>
+    <string name="front_of_class">Front of class</string>
+    <string name="time_saved_fmt">%1$d min saved today, no roll call</string>
+    <string name="time_saved_sub">About %1$s hours this semester</string>
+    <string name="seat_toast_fmt">%1$s · %2$s · %3$s</string>
+    <string name="seat_empty_fmt">Seat %1$s is empty</string>
+
+    <!-- Professor: attendance -->
+    <string name="attendance">Attendance</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="attendance_saved">Attendance saved</string>
+    <string name="search_hint">Search by name</string>
+    <string name="group_ontime">On time</string>
+    <string name="group_late">Late</string>
+    <string name="group_low">Low focus</string>
+    <string name="group_absent">Absent</string>
+    <string name="marked_present">Marked present</string>
+    <string name="marked_absent">Marked absent</string>
+    <string name="export_subject">Attendance %1$s</string>
+    <string name="att_sub_fmt">%1$s · %2$s</string>
+
+
+    <!-- Student record -->
+    <string name="call">Call</string>
+    <string name="email">Email</string>
+    <string name="stat_attendance">Attendance</string>
+    <string name="stat_missed">Hours missed</string>
+    <string name="stat_late">Late arrivals</string>
+    <string name="stat_score">Focus score</string>
+    <string name="stat_pickups">Pick-ups per class</string>
+    <string name="missed_value_fmt">%1$s h</string>
+    <string name="weekly_summary">Weekly summary</string>
+    <string name="recent_sessions">Recent sessions</string>
+    <string name="session_sub_fmt">Focus %1$d · %2$d pick-ups</string>
+    <string name="excuse_sub_fmt">%1$s · %2$s</string>
+    <string name="play_voice">Play voice note</string>
+    <string name="report_subject">AttendX report: %1$s</string>
+    <string name="email_subject">About your attendance in %1$s</string>
+    <string name="no_sessions">No sessions yet</string>
+    <string name="student_id_line">ID %1$s · %2$s</string>
+
+    <string-array name="excuse_reasons">
+        <item>Medical</item>
+        <item>Family emergency</item>
+        <item>University event</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- v2: fragments, smart chair (USB), excuses, warning levels -->
+    <string name="absent_day">Absent day</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="add_contact">Add contact</string>
+    <string name="sms">SMS</string>
+    <string name="sms_body">Hi %1$s, please check your attendance in %2$s.</string>
+    <string name="attendance_of_fmt">Attendance · %1$s</string>
+    <string name="avg_focus">Avg focus</string>
+    <string name="times_late">Times late</string>
+    <string name="building_fmt">Building %1$s</string>
+    <string name="call_dialer_instead">No call permission: opening the dialer instead</string>
+    <string name="campus_map">Campus map</string>
+    <string name="cancel">Cancel</string>
+    <string name="checkin_history">Check-in history</string>
+    <string name="delete_record">Delete record</string>
+    <string name="delete_record_msg">Delete the record of %1$s? This cannot be undone.</string>
+    <string name="record_deleted">Record deleted</string>
+    <string name="records_hint">Tap the bin to remove a wrong record</string>
+    <string name="email_copy">Also email a copy to my professor</string>
+    <string name="excuse_accepted">Accepted</string>
+    <string name="excuse_rejected">Rejected</string>
+    <string name="excuse_pending">Pending</string>
+    <string name="excuse_accepted_toast">Excuse accepted: the absence is now excused</string>
+    <string name="excuse_rejected_toast">Excuse rejected</string>
+    <string name="excuse_deleted">Excuse taken back</string>
+    <string name="excuse_for_fmt">For %1$s</string>
+    <string name="excuse_mail_subject">Absence excuse: %1$s, %2$s</string>
+    <string name="excuse_status_fmt">Latest excuse (%1$s): %2$s</string>
+    <string name="excuses_to_review">Excuses</string>
+    <string name="get_started">Get started</string>
+    <string name="group_excused">Excused</string>
+    <string name="id_format">Use the ID from your university card (e.g. U24200139 or P1001)</string>
+    <string name="my_excuses">My excuses</string>
+    <string name="my_location">My location</string>
+    <string name="nav_history">History</string>
+    <string name="no_absences">No absences to excuse in this class</string>
+    <string name="no_excuses">No excuses yet</string>
+    <string name="no_excuses_student">This student has not sent any excuse</string>
+    <string name="no_focus_absent">No focus data (not in class)</string>
+    <string name="no_history">No check-ins yet</string>
+    <string name="no_students_found">No students match your search</string>
+    <string name="note_label">Note (at least 10 letters)</string>
+    <string name="note_too_short">Please write at least 10 letters</string>
+    <string name="pick_student">Choose a student on the left</string>
+    <string name="present">Present</string>
+    <string name="status_excused">Excused</string>
+    <string name="take_back_excuse">Take back excuse</string>
+    <string name="take_back_excuse_msg">Delete this excuse? Your professor has not seen it yet.</string>
+    <string name="warn_ok">On track</string>
+    <string name="warn_first">1st warning</string>
+    <string name="warn_second">2nd warning</string>
+    <string name="warn_withdraw">Withdrawal risk</string>
+    <string name="you_checked_in_fmt">Checked in to %1$s at seat %2$s</string>
+    <string name="demo_student">Demo student</string>
+    <string name="demo_professor">Demo professor</string>
+    <string name="km_away_fmt">%1$s km away</string>
+    <string name="perm_location">Location (campus map)</string>
+
+    <!-- AttendX Code: rotating check-in code + campus check + focus mode (no hardware) -->
+    <string name="already_checked_in">You are already checked in today</string>
+    <string name="code_title">Check in</string>
+    <string name="code_message">Type the 6-digit code on your professor\'s screen and your seat. Your location must be on campus.</string>
+    <string name="code_hint">6-digit code</string>
+    <string name="seat_hint">Seat, e.g. B4</string>
+    <string name="check_in">Check in</string>
+    <string name="code_enter">Enter the 6-digit code</string>
+    <string name="code_wrong_fmt">Wrong or expired code. Ask for the new one (%1$d tries left)</string>
+    <string name="code_locked_fmt">Too many wrong codes. Try again in %1$d s</string>
+    <string name="seat_enter">Enter your seat, e.g. B4</string>
+    <string name="seat_not_in_room_fmt">That seat is not in %1$s (A1 to %2$s)</string>
+    <string name="seat_taken_fmt">Seat %1$s is already taken</string>
+    <string name="distracted_title">Marked Distracted</string>
+    <string name="distracted_text">You were away from class for %1$s in total (grace period %2$s).</string>
+    <string name="back_grace_fmt">Welcome back! Away %1$s · grace left %2$s</string>
+    <string name="tap_to_check_in">Tap to check in with the code</string>
+    <string name="grace_on_break">On a break · not counted</string>
+    <string name="grace_used_up">Grace used up · Distracted</string>
+    <string name="grace_left_fmt">Grace left %1$s</string>
+    <string name="enter_code_chip">Not checked in · enter code</string>
+    <string name="code_live_fmt">Check-in code %1$s · new code in %2$d s</string>
+    <string name="code_chip_fmt">Code %1$s · %2$d s</string>
+    <string name="code_chip_off">Start the class to show the check-in code</string>
+    <!-- Bluetooth check-in -->
+    <string name="bt_permission">Allow \"Nearby devices\" so the app can use Bluetooth, then tap Check in again.</string>
+    <string name="bt_off">Turn Bluetooth on first.</string>
+    <string name="bt_no_paired">No paired phones. Pair with the professor\'s phone once in Settings › Bluetooth.</string>
+    <string name="bt_pick_professor">Which phone is your professor\'s?</string>
+    <string name="bt_sending">Sending to the professor\'s phone…</string>
+    <string name="bt_failed">Could not reach the professor\'s phone. You must be in the classroom (Bluetooth range).</string>
+    <string name="bt_err_code">The code has changed. Type the new code.</string>
+    <string name="bt_err_noclass">The professor has not started the class yet.</string>
+    <string name="bt_err_student">The professor\'s phone does not know this student.</string>
+    <string name="bt_server_on">Bluetooth on: students in the room can check in.</string>
+    <string name="bt_turn_on">Turn on Bluetooth so students can check in.</string>
+    <string name="bt_checked_in_fmt">%1$s checked in at %2$s (Bluetooth)</string>
+    <string name="class_ended_title">Class ended</string>
+    <string name="class_ended_text">The professor ended the class. Your focus session is saved.</string>
+    <string name="no_phone_title_fmt">Seat %1$s · mark present (no phone)</string>
+    <string name="no_phone_done_fmt">%1$s marked present at %2$s (no phone)</string>
+    <string name="bt_distracted_fmt">%1$s is Distracted (away %2$s)</string>
+</resources>

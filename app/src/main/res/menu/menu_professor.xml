@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Options shown by the "more" button on Start class (PopupMenu) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_sign_out"
+        android:title="@string/sign_out" />
+</menu>

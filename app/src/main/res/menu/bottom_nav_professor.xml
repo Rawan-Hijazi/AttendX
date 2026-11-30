@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Professor bottom navigation: 2 fragments + "Students" opens AttendanceActivity -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_class" android:icon="@drawable/ic_clock" android:title="@string/nav_class" />
+    <item android:id="@+id/nav_seats" android:icon="@drawable/ic_grid" android:title="@string/nav_seats" />
+    <item android:id="@+id/nav_students" android:icon="@drawable/ic_users" android:title="@string/nav_students" />
+</menu>

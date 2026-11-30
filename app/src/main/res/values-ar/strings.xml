@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic translation (layouts flip to right-to-left automatically) -->
+<resources>
+    <string name="app_name">AttendX Code</string>
+
+    <string name="tagline">نظام ذكي للحضور والتركيز يعمل بإنترنت الأشياء</string>
+    <string name="chair_node">رمز الحصة · بلوتوث</string>
+    <string name="desk_node">SQLite · يعمل دون إنترنت</string>
+    <string name="back">رجوع</string>
+    <string name="more">خيارات أخرى</string>
+    <string name="close">إغلاق</string>
+    <string name="share">مشاركة</string>
+    <string name="search">بحث</string>
+    <string name="save">حفظ</string>
+    <string name="permission_needed">هذه الميزة تحتاج إلى إذن</string>
+    <string name="no_app_found">لا يوجد تطبيق لفتح هذا</string>
+    <string name="lang_switch">English</string>
+
+    <string name="welcome_back">مرحبًا بعودتك</string>
+    <string name="sign_in_to_continue">سجّل الدخول للمتابعة</string>
+    <string name="role_student">طالب</string>
+    <string name="role_professor">أستاذ</string>
+    <string name="student_id">الرقم الجامعي</string>
+    <string name="staff_id">الرقم الوظيفي</string>
+    <string name="student_id_hint">مثال: U24200139</string>
+    <string name="staff_id_hint">مثال: P1001</string>
+    <string name="password">كلمة المرور</string>
+    <string name="remember_me">تذكرني</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="register_link">ليس لديك حساب؟ سجّل الآن</string>
+    <string name="register_hint">اطلب من أستاذك أو قسم تقنية المعلومات إنشاء حسابك</string>
+    <string name="wrong_login">الرقم أو كلمة المرور غير صحيحة</string>
+    <string name="enter_id">أدخل رقمك</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+    <string name="welcome_toast">مرحبًا بعودتك يا %1$s</string>
+
+    <string name="welcome">أهلًا بك</string>
+    <string name="how_it_works">كيف يعمل AttendX</string>
+    <string name="play_video">تشغيل الفيديو</string>
+    <string name="three_steps">ثلاث خطوات في كل محاضرة</string>
+    <string name="step1_title">اختر مقعدك</string>
+    <string name="step1_sub">اجلس في أي مكان في القاعة وتذكّر رقم مقعدك، مثل B4.</string>
+    <string name="step2_title">اكتب رمز الحصة</string>
+    <string name="step2_sub">أدخل الرمز المكوّن من 6 أرقام من شاشة الأستاذ ورقم مقعدك. هاتفك يرسله إلى هاتف الأستاذ عبر البلوتوث، لذلك يجب أن تكون في القاعة.</string>
+    <string name="step3_title">هاتفك يصبح هادئًا</string>
+    <string name="step3_sub">وضع التركيز يبدأ تلقائيًا. الخروج من التطبيق أطول من فترة السماح = مشتّت.</string>
+    <string name="allow_these">اسمح بهذه الأذونات ليعمل AttendX</string>
+    <string name="perm_notifications">الإشعارات</string>
+    <string name="perm_dnd">الوصول إلى «عدم الإزعاج»</string>
+    <string name="perm_camera">الكاميرا والميكروفون</string>
+    <string name="status_allowed">مسموح</string>
+    <string name="status_needed">اضغط للسماح</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_focus">التركيز</string>
+    <string name="nav_class">المحاضرة</string>
+    <string name="nav_seats">المقاعد</string>
+    <string name="nav_students">الطلاب</string>
+
+    <string name="home">الرئيسية</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="good_morning">صباح الخير يا %1$s</string>
+    <string name="good_afternoon">مساء الخير يا %1$s</string>
+    <string name="good_evening">مساء الخير يا %1$s</string>
+    <string name="checked_in">تم تسجيل الحضور</string>
+    <string name="not_checked_in">لم يُسجَّل الحضور</string>
+    <string name="now">الآن</string>
+    <string name="class_info">%1$s · %2$s–%3$s · مقعد %4$s</string>
+    <string name="class_info_no_seat">%1$s · %2$s–%3$s</string>
+    <string name="maps">الخرائط</string>
+    <string name="focus_mode">وضع التركيز</string>
+    <string name="score">النتيجة</string>
+    <string name="focus_today">التركيز اليوم</string>
+    <string name="pickups_today">مرات رفع الهاتف اليوم</string>
+    <string name="streak">أيام متتالية</string>
+    <string name="days_fmt">%1$d أيام</string>
+    <string name="attendance_semester">الحضور هذا الفصل</string>
+    <string name="missed_fmt">%1$s ساعة غياب · الإنذار الأول عند 6 ساعات (10%%)</string>
+    <string name="university_rule" formatted="false">نظام الجامعة: الإنذار الثاني عند 9 ساعات (15%)، والانسحاب عند 12 ساعة (20%).</string>
+    <string name="find_my_class">ابحث عن قاعتي</string>
+    <string name="walk_fmt">%1$s · حوالي %2$d دقائق مشيًا</string>
+    <string name="attendance_warning_title">تنبيه حضور</string>
+    <string name="attendance_warning_text">غبت %1$s ساعة في %2$s. الحالة: %3$s.</string>
+    <string name="no_warning">لا توجد تنبيهات حضور. أحسنت!</string>
+    <string name="channel_name">الحضور والتركيز</string>
+
+    <string name="seat_chip">تم الحضور · مقعد %1$s</string>
+    <string name="dnd_on">«عدم الإزعاج» مفعّل</string>
+    <string name="dnd_off">اضغط للسماح بـ«عدم الإزعاج»</string>
+    <string name="of_class">من محاضرة مدتها %1$d دقيقة</string>
+    <string name="time_away">الوقت بعيدًا عن التركيز</string>
+    <string name="away_fmt">%1$s / %2$s</string>
+    <string name="pickups_fmt">رفعت الهاتف %1$d مرات في هذه المحاضرة</string>
+    <string name="away_hint">يمكنك مغادرة التطبيق %1$d دقائق بالمجموع في هذه المحاضرة. بعدها تُسجَّل مشتتاً.</string>
+    <string name="focus_sounds">أصوات التركيز</string>
+    <string name="rain_quiet">مطر · بصوت هادئ</string>
+    <string name="take_break">خذ استراحة</string>
+    <string name="end_break">إنهاء الاستراحة</string>
+    <string name="end_session">إنهاء الجلسة</string>
+    <string name="break_started">بدأت الاستراحة: 5 دقائق</string>
+    <string name="session_saved">تم حفظ جلسة التركيز</string>
+    <string name="low_focus_toast">ابتعدت أكثر من فترة السماح: تم تسجيلك مشتتاً.</string>
+    <string name="not_checked_in_hint">اضغط هنا وأدخل رمز اليوم من أستاذك لتسجيل الحضور. يبدأ وضع التركيز مباشرة.</string>
+    <string name="back_after">أهلًا بعودتك! كنت بعيدًا %1$d ثانية</string>
+    <string name="pickup_detected">تم رصد رفع الهاتف</string>
+
+
+
+    <string name="status_ontime">في الوقت</string>
+    <string name="status_late">متأخر</string>
+    <string name="status_late_fmt">متأخر %1$d دقيقة</string>
+    <string name="status_low">مشتت</string>
+    <string name="status_absent">غائب</string>
+    <string name="checkin_sub_fmt">%1$s · مقعد %2$s · %3$s</string>
+
+    <string name="navigate">ابدأ التوجيه</string>
+    <string name="on_campus">أنت في الحرم الجامعي</string>
+    <string name="off_campus">لست في الحرم الجامعي بعد</string>
+    <string name="walk_chip">%1$d دقائق مشيًا · %2$d م</string>
+    <string name="room_starts">%1$s · قاعة %2$s · تبدأ %3$s</string>
+    <string name="share_location_text">أنا في الطريق إلى %1$s: %2$s</string>
+    <string name="location_needed">اسمح بالموقع لمعرفة المسافة</string>
+
+    <string name="absence_excuse">عذر الغياب</string>
+    <string name="class_label">المادة</string>
+    <string name="reason">السبب</string>
+    <string name="photo_of_note">صورة العذر</string>
+    <string name="tap_to_take_photo">اضغط لتصوير العذر</string>
+    <string name="rotate">تدوير</string>
+    <string name="crop">قص</string>
+    <string name="brighten">إضاءة</string>
+    <string name="voice_message">رسالة صوتية</string>
+    <string name="tap_to_record">اضغط على الميكروفون للتسجيل</string>
+    <string name="recording">جارٍ التسجيل…</string>
+    <string name="note_hint">اكتب ملاحظة قصيرة</string>
+    <string name="send_to_professor">أرسل إلى الأستاذ</string>
+    <string name="excuse_sent">تم حفظ العذر. سيراجعه أستاذك.</string>
+    <string name="take_photo_first">صوّر العذر أولًا</string>
+    <string name="delete">حذف</string>
+    <string name="record">تسجيل</string>
+
+    <string name="sign_out">تسجيل الخروج</string>
+
+    <string name="start_class">ابدأ المحاضرة</string>
+    <string name="end_class">إنهاء المحاضرة</string>
+    <string name="classes_today_fmt">%1$d محاضرات اليوم</string>
+    <string name="course">المادة</string>
+    <string name="room">القاعة</string>
+    <string name="choose_room">اختر قاعة</string>
+    <string name="late_after">متأخر بعد</string>
+    <string name="focus_limit">فترة السماح (الوقت خارج التطبيق)</string>
+    <string name="min_fmt">%1$d دقيقة</string>
+    <string name="checkin_from">يمكن للطلاب تسجيل الحضور من %1$s</string>
+    <string name="today">اليوم</string>
+    <string name="next">التالية</string>
+    <string name="later">لاحقًا</string>
+    <string name="class_started">بدأت المحاضرة. يمكن للطلاب تسجيل الحضور الآن.</string>
+    <string name="class_ended">انتهت المحاضرة</string>
+    <string name="room_seats_fmt">%1$s · %2$d مقعدًا</string>
+    <string name="class_row_sub">شعبة %1$s · %2$s · %3$s</string>
+
+    <string name="live_seat_map">خريطة المقاعد المباشرة</string>
+    <string name="seat_sub_fmt">%1$s · %2$s · %3$s</string>
+    <string name="present_fmt">%1$d من %2$d حاضرون</string>
+    <string name="ontime_fmt">%1$d في الوقت</string>
+    <string name="late_fmt">%1$d متأخرون</string>
+    <string name="low_fmt">%1$d مشتت</string>
+    <string name="empty_fmt">%1$d فارغة</string>
+    <string name="front_of_class">مقدمة القاعة</string>
+    <string name="time_saved_fmt">وفّرت %1$d دقائق اليوم دون نداء الأسماء</string>
+    <string name="time_saved_sub">حوالي %1$s ساعة هذا الفصل</string>
+    <string name="seat_toast_fmt">%1$s · %2$s · %3$s</string>
+    <string name="seat_empty_fmt">المقعد %1$s فارغ</string>
+
+    <string name="attendance">الحضور</string>
+    <string name="export_csv">تصدير CSV</string>
+    <string name="attendance_saved">تم حفظ الحضور</string>
+    <string name="search_hint">ابحث بالاسم</string>
+    <string name="group_ontime">في الوقت</string>
+    <string name="group_late">متأخرون</string>
+    <string name="group_low">تركيز منخفض</string>
+    <string name="group_absent">غائبون</string>
+    <string name="marked_present">تم تسجيله حاضرًا</string>
+    <string name="marked_absent">تم تسجيله غائبًا</string>
+    <string name="export_subject">الحضور %1$s</string>
+    <string name="att_sub_fmt">%1$s · %2$s</string>
+
+
+    <string name="call">اتصال</string>
+    <string name="email">بريد</string>
+    <string name="stat_attendance">الحضور</string>
+    <string name="stat_missed">ساعات الغياب</string>
+    <string name="stat_late">مرات التأخير</string>
+    <string name="stat_score">نتيجة التركيز</string>
+    <string name="stat_pickups">رفع الهاتف لكل محاضرة</string>
+    <string name="missed_value_fmt">%1$s ساعة</string>
+    <string name="weekly_summary">ملخص الأسبوع</string>
+    <string name="recent_sessions">آخر الجلسات</string>
+    <string name="session_sub_fmt">تركيز %1$d · رفع الهاتف %2$d</string>
+    <string name="excuse_sub_fmt">%1$s · %2$s</string>
+    <string name="play_voice">تشغيل الرسالة الصوتية</string>
+    <string name="report_subject">تقرير AttendX: %1$s</string>
+    <string name="email_subject">بخصوص حضورك في %1$s</string>
+    <string name="no_sessions">لا توجد جلسات بعد</string>
+    <string name="student_id_line">الرقم %1$s · %2$s</string>
+
+    <string-array name="excuse_reasons">
+        <item>طبي</item>
+        <item>ظرف عائلي طارئ</item>
+        <item>فعالية جامعية</item>
+        <item>أخرى</item>
+    </string-array>
+
+    <!-- v2: fragments, Bluetooth chair, excuses, warning levels -->
+    <string name="absent_day">يوم الغياب</string>
+    <string name="accept">قبول</string>
+    <string name="reject">رفض</string>
+    <string name="add_contact">إضافة جهة اتصال</string>
+    <string name="sms">رسالة</string>
+    <string name="sms_body">مرحبًا %1$s، يرجى مراجعة حضورك في %2$s.</string>
+    <string name="attendance_of_fmt">الحضور · %1$s</string>
+    <string name="avg_focus">متوسط التركيز</string>
+    <string name="times_late">مرات التأخير</string>
+    <string name="building_fmt">مبنى %1$s</string>
+    <string name="call_dialer_instead">لا يوجد إذن اتصال: سيتم فتح لوحة الاتصال</string>
+    <string name="campus_map">خريطة الحرم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="checkin_history">سجل الحضور</string>
+    <string name="delete_record">حذف السجل</string>
+    <string name="delete_record_msg">حذف سجل يوم %1$s؟ لا يمكن التراجع.</string>
+    <string name="record_deleted">تم حذف السجل</string>
+    <string name="records_hint">اضغط سلة المهملات لحذف سجل خاطئ</string>
+    <string name="email_copy">أرسل نسخة إلى أستاذي بالبريد أيضًا</string>
+    <string name="excuse_accepted">مقبول</string>
+    <string name="excuse_rejected">مرفوض</string>
+    <string name="excuse_pending">قيد المراجعة</string>
+    <string name="excuse_accepted_toast">تم قبول العذر: أصبح الغياب بعذر</string>
+    <string name="excuse_rejected_toast">تم رفض العذر</string>
+    <string name="excuse_deleted">تم سحب العذر</string>
+    <string name="excuse_for_fmt">عن يوم %1$s</string>
+    <string name="excuse_mail_subject">عذر غياب: %1$s، %2$s</string>
+    <string name="excuse_status_fmt">آخر عذر (%1$s): %2$s</string>
+    <string name="excuses_to_review">الأعذار</string>
+    <string name="get_started">ابدأ</string>
+    <string name="group_excused">بعذر</string>
+    <string name="id_format">استخدم الرقم من بطاقتك الجامعية (مثل U24200139 أو P1001)</string>
+    <string name="my_excuses">أعذاري</string>
+    <string name="my_location">موقعي</string>
+    <string name="nav_history">السجل</string>
+    <string name="no_absences">لا يوجد غياب يحتاج عذرًا في هذه المادة</string>
+    <string name="no_excuses">لا توجد أعذار بعد</string>
+    <string name="no_excuses_student">لم يرسل هذا الطالب أي عذر</string>
+    <string name="no_focus_absent">لا توجد بيانات تركيز (لم يحضر)</string>
+    <string name="no_history">لا يوجد حضور مسجل بعد</string>
+    <string name="no_students_found">لا يوجد طلاب يطابقون البحث</string>
+    <string name="note_label">ملاحظة (10 أحرف على الأقل)</string>
+    <string name="note_too_short">يرجى كتابة 10 أحرف على الأقل</string>
+    <string name="pick_student">اختر طالبًا من القائمة</string>
+    <string name="present">حاضر</string>
+    <string name="status_excused">بعذر</string>
+    <string name="take_back_excuse">سحب العذر</string>
+    <string name="take_back_excuse_msg">حذف هذا العذر؟ لم يراجعه أستاذك بعد.</string>
+    <string name="warn_ok">وضع جيد</string>
+    <string name="warn_first">الإنذار الأول</string>
+    <string name="warn_second">الإنذار الثاني</string>
+    <string name="warn_withdraw">خطر الانسحاب</string>
+    <string name="you_checked_in_fmt">تم تسجيل حضورك في %1$s بالمقعد %2$s</string>
+    <string name="demo_student">طالب تجريبي</string>
+    <string name="demo_professor">أستاذ تجريبي</string>
+    <string name="km_away_fmt">على بُعد %1$s كم</string>
+    <string name="perm_location">الموقع (خريطة الحرم)</string>
+
+    <!-- AttendX Code -->
+    <string name="already_checked_in">لقد سجلت حضورك اليوم</string>
+    <string name="code_title">تسجيل الحضور</string>
+    <string name="code_message">اكتب الرمز المكوّن من 6 أرقام الظاهر على شاشة أستاذك ورقم مقعدك. يجب أن تكون داخل الحرم الجامعي.</string>
+    <string name="code_hint">رمز من 6 أرقام</string>
+    <string name="seat_hint">المقعد، مثلاً B4</string>
+    <string name="check_in">تسجيل الحضور</string>
+    <string name="code_enter">أدخل الرمز المكوّن من 6 أرقام</string>
+    <string name="code_wrong_fmt">الرمز خاطئ أو منتهي. اطلب الرمز الجديد (محاولات متبقية: %1$d)</string>
+    <string name="code_locked_fmt">محاولات خاطئة كثيرة. حاول بعد %1$d ث</string>
+    <string name="seat_enter">أدخل مقعدك، مثلاً B4</string>
+    <string name="seat_not_in_room_fmt">هذا المقعد غير موجود في %1$s (من A1 إلى %2$s)</string>
+    <string name="seat_taken_fmt">المقعد %1$s محجوز</string>
+    <string name="distracted_title">تم تسجيلك مشتتاً</string>
+    <string name="distracted_text">كنت خارج المحاضرة %1$s بالمجموع (فترة السماح %2$s).</string>
+    <string name="back_grace_fmt">أهلاً بعودتك! ابتعدت %1$s · المتبقي من السماح %2$s</string>
+    <string name="tap_to_check_in">اضغط لتسجيل الحضور بالرمز</string>
+    <string name="grace_on_break">استراحة · لا تُحتسب</string>
+    <string name="grace_used_up">انتهت فترة السماح · مشتت</string>
+    <string name="grace_left_fmt">المتبقي من السماح %1$s</string>
+    <string name="enter_code_chip">لم تسجل · أدخل الرمز</string>
+    <string name="code_live_fmt">رمز الحضور %1$s · رمز جديد بعد %2$d ث</string>
+    <string name="code_chip_fmt">الرمز %1$s · %2$d ث</string>
+    <string name="code_chip_off">ابدأ المحاضرة لإظهار رمز الحضور</string>
+    <!-- Bluetooth check-in -->
+    <string name="bt_permission">اسمح بـ \"الأجهزة القريبة\" ليستخدم التطبيق البلوتوث، ثم اضغط تسجيل الحضور مرة أخرى.</string>
+    <string name="bt_off">شغّل البلوتوث أولاً.</string>
+    <string name="bt_no_paired">لا توجد هواتف مقترنة. اقترن بهاتف الأستاذ مرة واحدة من الإعدادات › البلوتوث.</string>
+    <string name="bt_pick_professor">أي هاتف هو هاتف أستاذك؟</string>
+    <string name="bt_sending">جارٍ الإرسال إلى هاتف الأستاذ…</string>
+    <string name="bt_failed">تعذّر الوصول إلى هاتف الأستاذ. يجب أن تكون داخل القاعة (مدى البلوتوث).</string>
+    <string name="bt_err_code">تغيّر الرمز. اكتب الرمز الجديد.</string>
+    <string name="bt_err_noclass">لم يبدأ الأستاذ المحاضرة بعد.</string>
+    <string name="bt_err_student">هاتف الأستاذ لا يعرف هذا الطالب.</string>
+    <string name="bt_server_on">البلوتوث يعمل: يمكن للطلاب في القاعة تسجيل الحضور.</string>
+    <string name="bt_turn_on">شغّل البلوتوث ليتمكن الطلاب من تسجيل الحضور.</string>
+    <string name="bt_checked_in_fmt">%1$s سجّل حضوره في المقعد %2$s (بلوتوث)</string>
+    <string name="class_ended_title">انتهت المحاضرة</string>
+    <string name="class_ended_text">أنهى الأستاذ المحاضرة. تم حفظ جلسة التركيز.</string>
+    <string name="no_phone_title_fmt">المقعد %1$s · تسجيل حضور (بدون هاتف)</string>
+    <string name="no_phone_done_fmt">تم تسجيل حضور %1$s في %2$s (بدون هاتف)</string>
+    <string name="bt_distracted_fmt">%1$s مشتت (خارج التطبيق %2$s)</string>
+</resources>

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- base for all AX.* styles -->
+    <style name="AX" />
+
+    <!-- App theme: Material 3 dark with the AttendX colours -->
+    <style name="Theme.AttendX" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/cyan</item>
+        <item name="colorOnPrimary">@color/on_cyan</item>
+        <item name="colorPrimaryContainer">@color/cyan_deep</item>
+        <item name="colorOnPrimaryContainer">@color/cyan_ink</item>
+        <item name="colorSecondary">@color/cyan_ink</item>
+        <item name="colorOnSecondary">@color/on_cyan</item>
+        <item name="colorSecondaryContainer">@color/cyan_deep</item>
+        <item name="colorOnSecondaryContainer">@color/cyan_ink</item>
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorSurfaceContainer">@color/bg_deep</item>
+        <item name="colorOutline">@color/border_strong</item>
+        <item name="colorError">@color/danger</item>
+        <item name="android:colorBackground">@color/bg_base</item>
+        <item name="android:windowBackground">@color/bg_base</item>
+        <item name="android:statusBarColor">@color/bg_base</item>
+        <item name="android:navigationBarColor">@color/bg_deep</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="android:textColorHint">@color/text_muted</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="materialButtonStyle">@style/AX.Button</item>
+        <item name="materialAlertDialogTheme">@style/AX.Dialog</item>
+    </style>
+
+    <style name="AX.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorPrimary">@color/cyan</item>
+    </style>
+
+    <!-- Text styles -->
+    <style name="AX.Display">
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">@font/outfit_bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Headline">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">@font/outfit_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Title">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/outfit_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Number">
+        <item name="android:textSize">40sp</item>
+        <item name="android:fontFamily">@font/outfit_bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Body">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Small">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="AX.Label">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="AX.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <!-- Layout building blocks -->
+    <style name="AX.TopBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="AX.TopBarTitle" parent="AX.Title">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="AX.IconButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="tint">@color/text_primary</item>
+    </style>
+    <style name="AX.Card">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">16dp</item>
+    </style>
+    <style name="AX.RowIcon">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/bg_circle_cyan_deep</item>
+        <item name="tint">@color/cyan_ink</item>
+    </style>
+    <style name="AX.Chip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:background">@drawable/bg_chip_cyan</item>
+        <item name="android:textColor">@color/cyan_ink</item>
+    </style>
+    <style name="AX.Chip.Green">
+        <item name="android:background">@drawable/bg_chip_green</item>
+        <item name="android:textColor">@color/green_ink</item>
+    </style>
+    <style name="AX.Chip.Amber">
+        <item name="android:background">@drawable/bg_chip_amber</item>
+        <item name="android:textColor">@color/amber_ink</item>
+    </style>
+    <style name="AX.Chip.Red">
+        <item name="android:background">@drawable/bg_chip_red</item>
+        <item name="android:textColor">@color/danger_ink</item>
+    </style>
+    <style name="AX.Chip.Neutral">
+        <item name="android:background">@drawable/bg_chip_neutral</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="AX.FieldLabel" parent="AX.Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="AX.Input">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_muted</item>
+        <item name="android:drawablePadding">12dp</item>
+    </style>
+    <style name="AX.Spinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/bg_spinner</item>
+        <item name="android:popupBackground">@drawable/bg_card</item>
+    </style>
+    <style name="AX.Segment">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_segment_option</item>
+        <item name="android:textColor">@color/seg_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+    <style name="AX.Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/border_card</item>
+    </style>
+    <style name="AX.Progress" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">8dp</item>
+        <item name="android:max">100</item>
+        <item name="android:progressDrawable">@drawable/progress_cyan</item>
+    </style>
+    <style name="AX.SeekBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:progressTint">@color/cyan</item>
+        <item name="android:thumbTint">@color/cyan</item>
+        <item name="android:progressBackgroundTint">@color/bg_muted</item>
+    </style>
+    <style name="AX.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/bg_deep</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/AX.NavIndicator</item>
+        <item name="itemTextAppearanceActive">@style/AX.NavText</item>
+        <item name="itemTextAppearanceInactive">@style/AX.NavText</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="AX.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cyan_deep</item>
+    </style>
+    <style name="AX.NavText" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="AX.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/cyan</item>
+        <item name="android:textColor">@color/on_cyan</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconTint">@color/on_cyan</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">20dp</item>
+    </style>
+    <style name="AX.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/bg_input</item>
+        <item name="strokeColor">@color/border_strong</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconTint">@color/text_primary</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">20dp</item>
+    </style>
+    <style name="AX.Button.Small" parent="AX.Button.Secondary">
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="iconSize">18dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="AX.Button.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textColor">@color/cyan</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconTint">@color/cyan</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">20dp</item>
+    </style>
+    <style name="AX.Toggle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/bg_toggle</item>
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>
